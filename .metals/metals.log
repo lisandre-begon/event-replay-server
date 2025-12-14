@@ -1,0 +1,639 @@
+2025.12.14 19:30:49 INFO  Started: Metals version 1.6.4 in folders '/home/lisandre-begon/Projet/event-replay-server' for client Visual Studio Code 1.106.3.
+2025.12.14 19:30:50 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2025.12.14 19:30:50 INFO  tracing is disabled for protocol mcp, to enable tracing of incoming and outgoing JSON messages create an empty file at /home/lisandre-begon/Projet/event-replay-server/.metals/mcp.trace.json or /home/lisandre-begon/.cache/metals/mcp.trace.json
+déc. 14, 2025 7:30:51 PM io.undertow.Undertow start
+INFO: starting server: Undertow - 2.3.12.Final
+déc. 14, 2025 7:30:51 PM org.xnio.Xnio <clinit>
+INFO: XNIO version 3.8.17.Final
+déc. 14, 2025 7:30:51 PM org.xnio.nio.NioXnio <clinit>
+INFO: XNIO NIO Implementation Version 3.8.17.Final
+déc. 14, 2025 7:30:51 PM org.jboss.threads.Version <clinit>
+INFO: JBoss Threads version 3.5.0.Final
+2025.12.14 19:30:50 INFO  Metals MCP server started on port: 32859.
+déc. 14, 2025 7:30:51 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFOS: Unsupported notification method: $/setTrace
+2025.12.14 19:31:02 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:31:02 WARN  no build target for: /home/lisandre-begon/Projet/event-replay-server/build.sbt
+2025.12.14 19:31:02 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:31:03 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:31:03 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:31:04 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:31:04 INFO  time: code lens generation in 1.39s
+2025.12.14 19:31:07 WARN  no build target for: /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala
+2025.12.14 19:31:07 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:31:07 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:31:08 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:31:08 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:31:09 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:31:11 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:31:11 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:31:12 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:31:12 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:31:12 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:31:15 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:31:15 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:31:15 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:31:15 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:31:16 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:31:16 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:31:18 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:31:18 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:31:18 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:31:18 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:31:20 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:31:20 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:31:20 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:31:20 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:31:21 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:31:21 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:31:22 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:31:22 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:31:24 WARN  no build target for: /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala
+2025.12.14 19:31:24 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:31:25 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:31:53 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+déc. 14, 2025 7:31:53 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFOS: Unsupported notification method: $/setTrace
+déc. 14, 2025 7:31:53 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFOS: Unsupported notification method: $/setTrace
+2025.12.14 19:31:54 INFO  Client initialize request - Protocol: 2025-06-18, Capabilities: ClientCapabilities[experimental=null, roots=RootCapabilities[listChanged=true], sampling=Sampling[], elicitation=Elicitation[]], Info: Implementation[name=Visual Studio Code, title=null, version=1.106.3]
+2025.12.14 19:31:54 WARN  Client requested unsupported protocol version: 2025-06-18, so the server will suggest the 2024-11-05 version instead
+2025.12.14 19:31:55 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:32:17 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:32:17 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:32:17 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:32:17 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:32:17 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:32:17 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:32:17 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:32:17 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:32:17 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:32:17 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:32:17 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:32:17 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:32:17 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:32:17 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:32:18 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:32:18 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:32:18 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:32:18 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:32:18 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:32:18 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:32:18 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:32:18 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:32:18 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:32:18 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:32:18 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:32:18 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:32:18 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:32:18 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:32:19 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:32:19 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:32:19 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:32:18 WARN  no build target for: /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala
+2025.12.14 19:32:19 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:32:22 WARN  no build target for: /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala
+2025.12.14 19:32:22 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:32:29 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:32:33 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:33:08 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:33:08 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:33:08 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:33:09 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:33:08 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:33:09 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:33:08 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:33:09 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:33:10 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:33:09 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:33:10 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:33:09 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:33:10 WARN  no build target for: /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala
+2025.12.14 19:33:09 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:33:14 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:33:14 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:33:14 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:33:15 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:33:14 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:33:15 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:33:15 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:33:15 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:33:18 WARN  no build target for: /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala
+2025.12.14 19:33:18 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:33:18 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+déc. 14, 2025 7:33:23 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleNotification
+AVERTISSEMENT: Notification threw an exception: {
+  "jsonrpc": "2.0",
+  "method": "metals/didFocusTextDocument",
+  "params": [
+    "vscode-chat-code-block://dnnjb2rllwnoyxqtc2vzc2lvbjovl2xvy2fsl05xtmhzek5otm1zdfpxrm1puzawt0rsbuxuzzbzvef0tkrvm1pxtxdavgd5wxpkaw/response_023309b0-15af-429d-9aac-b0ff8c46f191/0#%7B%22references%22%3A%5B%7B%22uri%22%3A%7B%22%24mid%22%3A1%2C%22fsPath%22%3A%22%2Fhome%2Flisandre-begon%2FProjet%2Fevent-replay-server%2Fsrc%2Fmain%2Fscala%2Fcom%2Fexample%2Fers%2Fdomain.scala%22%2C%22external%22%3A%22file%3A%2F%2F%2Fhome%2Flisandre-begon%2FProjet%2Fevent-replay-server%2Fsrc%2Fmain%2Fscala%2Fcom%2Fexample%2Fers%2Fdomain.scala%22%2C%22path%22%3A%22%2Fhome%2Flisandre-begon%2FProjet%2Fevent-replay-server%2Fsrc%2Fmain%2Fscala%2Fcom%2Fexample%2Fers%2Fdomain.scala%22%2C%22scheme%22%3A%22file%22%7D%7D%5D%7D"
+  ]
+}
+java.nio.file.FileSystemNotFoundException: Provider "vscode-chat-code-block" not installed
+	at java.base/java.nio.file.Path.of(Path.java:213)
+	at java.base/java.nio.file.Paths.get(Paths.java:98)
+	at scala.meta.internal.mtags.MtagsEnrichments$XtensionURIMtags.toAbsolutePath(MtagsEnrichments.scala:149)
+	at scala.meta.internal.mtags.MtagsEnrichments$XtensionStringMtags.toAbsolutePath(MtagsEnrichments.scala:209)
+	at scala.meta.internal.metals.MetalsEnrichments$XtensionString.toAbsolutePath(MetalsEnrichments.scala:778)
+	at scala.meta.internal.metals.MetalsEnrichments$XtensionString.toAbsolutePath(MetalsEnrichments.scala:775)
+	at scala.meta.internal.metals.WorkspaceLspService.didFocus(WorkspaceLspService.scala:789)
+	at scala.meta.metals.lsp.DelegatingScalaService.didFocus(DelegatingScalaService.scala:42)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.lambda$recursiveFindRpcMethods$0(GenericEndpoint.java:65)
+	at org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.notify(GenericEndpoint.java:160)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.handleNotification(RemoteEndpoint.java:231)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.consume(RemoteEndpoint.java:198)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.handleMessage(StreamMessageProducer.java:185)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.listen(StreamMessageProducer.java:97)
+	at org.eclipse.lsp4j.jsonrpc.json.ConcurrentMessageProcessor.run(ConcurrentMessageProcessor.java:114)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025.12.14 19:33:27 WARN  no build target for: /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala
+2025.12.14 19:33:27 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:33:27 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:33:27 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:33:27 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:33:27 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+déc. 14, 2025 7:33:28 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint fallbackResponseError
+GRAVE: Internal error: Provider "vscode-chat-code-block" not installed
+java.nio.file.FileSystemNotFoundException: Provider "vscode-chat-code-block" not installed
+	at java.base/java.nio.file.Path.of(Path.java:213)
+	at java.base/java.nio.file.Paths.get(Paths.java:98)
+	at scala.meta.internal.mtags.MtagsEnrichments$XtensionURIMtags.toAbsolutePath(MtagsEnrichments.scala:149)
+	at scala.meta.internal.mtags.MtagsEnrichments$XtensionStringMtags.toAbsolutePath(MtagsEnrichments.scala:209)
+	at scala.meta.internal.metals.MetalsEnrichments$XtensionString.toAbsolutePath(MetalsEnrichments.scala:778)
+	at scala.meta.internal.metals.MetalsEnrichments$XtensionString.toAbsolutePath(MetalsEnrichments.scala:775)
+	at scala.meta.internal.metals.WorkspaceLspService.executeCommand(WorkspaceLspService.scala:1243)
+	at scala.meta.metals.lsp.DelegatingScalaService.executeCommand(DelegatingScalaService.scala:169)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.lambda$recursiveFindRpcMethods$0(GenericEndpoint.java:65)
+	at org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.request(GenericEndpoint.java:128)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.handleRequest(RemoteEndpoint.java:271)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.consume(RemoteEndpoint.java:201)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.handleMessage(StreamMessageProducer.java:185)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.listen(StreamMessageProducer.java:97)
+	at org.eclipse.lsp4j.jsonrpc.json.ConcurrentMessageProcessor.run(ConcurrentMessageProcessor.java:114)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025.12.14 19:33:27 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:33:28 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:33:28 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:33:28 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:33:29 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:33:29 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:33:30 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:33:30 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:33:30 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:33:30 WARN  no build target for: /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala
+2025.12.14 19:33:30 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:33:33 WARN  no build target for: /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala
+2025.12.14 19:33:33 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:33:33 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:33:33 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:33:33 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:33:33 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:02 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:02 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:02 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:02 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:02 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:02 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:02 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:02 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:02 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:02 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:02 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:03 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:03 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:03 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:03 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:03 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:03 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:03 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:03 WARN  no build target for: /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala
+2025.12.14 19:34:03 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:03 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:06 WARN  no build target for: /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala
+2025.12.14 19:34:06 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:07 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:08 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:08 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:08 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:09 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:09 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:09 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:09 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:09 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:09 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:10 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:10 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:12 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:12 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:12 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:12 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:13 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:13 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:13 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:13 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:15 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:15 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:16 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:16 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:16 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:17 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:18 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:18 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:17 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:17 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:17 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:18 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:18 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:21 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:21 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:22 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:22 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:23 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:23 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:23 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:23 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:24 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:24 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:25 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:25 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:26 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:26 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:26 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:26 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:26 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:28 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:30 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:30 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:31 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:33 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:33 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:33 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:33 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:33 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:33 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:33 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:33 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+déc. 14, 2025 7:34:33 PM scala.meta.internal.pc.CompilerAccess handleError
+GRAVE: A severe compiler error occurred, full details of the error can be found in the error report /home/lisandre-begon/Projet/event-replay-server/.metals/.reports/metals-full/2025-12-14/r_compiler-error_19-34-33-962.md
+2025.12.14 19:34:34 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:34 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:33 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:33 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:34 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:34 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:35 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:35 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:35 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:39 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:39 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:39 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:39 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:39 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:39 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:40 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:39 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:40 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:39 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:39 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:40 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:40 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:40 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:40 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:40 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:40 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:40 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:41 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:41 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:41 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:41 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:42 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:41 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:41 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:41 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:42 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:42 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:42 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:42 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:43 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:42 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:42 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:42 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:43 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:42 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:42 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:43 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:43 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:43 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:43 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:43 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:43 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:43 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:43 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:44 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:43 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:43 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:44 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:45 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:44 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:44 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:45 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:44 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:44 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:44 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:45 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:47 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:48 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:49 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:50 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:50 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:50 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:50 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:50 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:50 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:51 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:51 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:52 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:52 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:52 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:53 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:53 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:53 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:54 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:53 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:54 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:54 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:54 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:54 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:54 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:54 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:54 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:54 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:54 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:55 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:54 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:55 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:55 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:55 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:55 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:55 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:55 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:56 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:55 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:55 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:56 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:55 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:56 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:57 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:34:58 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:35:01 WARN  no build target for: /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala
+2025.12.14 19:35:01 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:35:03 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:35:03 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:35:03 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:35:03 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:35:04 WARN  no build target for: /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala
+2025.12.14 19:35:04 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:35:05 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:35:06 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:35:14 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:35:14 WARN  no build target for: /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/Main.scala
+2025.12.14 19:35:14 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:35:14 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:35:14 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:35:14 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+déc. 14, 2025 7:35:31 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFOS: Unsupported notification method: $/setTrace
+2025.12.14 19:35:39 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:35:39 WARN  no build target for: /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala
+2025.12.14 19:35:39 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:35:39 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:35:44 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/ws.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:35:44 WARN  no build target for: /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/ws.scala
+2025.12.14 19:35:44 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/ws.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:35:44 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:35:44 WARN  no build target for: /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala
+2025.12.14 19:35:44 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:35:44 WARN  no build target for: /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/ws.scala
+2025.12.14 19:35:44 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/ws.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:35:45 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:21 WARN  no build target for: /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala
+2025.12.14 19:36:21 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:22 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:22 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:23 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:23 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:23 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:23 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:23 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:23 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:23 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:24 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:23 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:24 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:24 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+déc. 14, 2025 7:36:24 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 541
+2025.12.14 19:36:24 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:24 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:24 WARN  no build target for: /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala
+2025.12.14 19:36:24 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:24 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:28 WARN  no build target for: /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala
+2025.12.14 19:36:28 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:31 WARN  no build target for: /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/Main.scala
+2025.12.14 19:36:31 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:31 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:31 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:31 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:31 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:31 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:31 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:31 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:31 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:32 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:31 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:32 WARN  no build target for: /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/Main.scala
+2025.12.14 19:36:32 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:32 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:32 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:35 WARN  no build target for: /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/Main.scala
+2025.12.14 19:36:35 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:38 WARN  no build target for: /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/ws.scala
+2025.12.14 19:36:38 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/ws.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:38 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/ws.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:38 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/ws.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:38 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/ws.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:38 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/ws.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:38 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/ws.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:39 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/ws.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:39 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/ws.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:39 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/ws.scala. Using presentation compiler with project's scala-library version: 3.3.6
+déc. 14, 2025 7:36:39 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 589
+2025.12.14 19:36:39 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/ws.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:39 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/ws.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:39 WARN  no build target for: /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/ws.scala
+2025.12.14 19:36:39 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/ws.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:39 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/ws.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:39 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/ws.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:41 WARN  no build target for: /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/ws.scala
+2025.12.14 19:36:41 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/ws.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:44 WARN  no build target for: /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala
+2025.12.14 19:36:44 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:44 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:44 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:44 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:44 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:44 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:44 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:44 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:45 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:44 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:45 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:45 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:45 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:45 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:45 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:45 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:45 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:45 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:45 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:45 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:45 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:45 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:45 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:46 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:46 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:46 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:46 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:46 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:46 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:46 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:46 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:46 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:46 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:46 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:47 WARN  no build target for: /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala
+2025.12.14 19:36:47 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:46 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:46 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:49 WARN  no build target for: /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala
+2025.12.14 19:36:49 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:50 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:52 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:54 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:54 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:54 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:55 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:55 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:56 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:56 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:57 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:57 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:58 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:36:58 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:00 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:00 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:00 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:01 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:01 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:01 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:01 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:01 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:01 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:01 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:01 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:01 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:01 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:01 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:02 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:02 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:02 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:02 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:02 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:02 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:03 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:03 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:03 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:03 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:03 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:04 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:04 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:04 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:06 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:08 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:08 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:08 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:09 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:10 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:10 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:11 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:11 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:13 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:13 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:13 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:13 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:14 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:14 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:15 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:16 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:16 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:16 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:17 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:17 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:19 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:22 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:22 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:22 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:22 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:23 WARN  no build target for: /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala
+2025.12.14 19:37:23 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:32 WARN  no build target for: /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/ws.scala
+2025.12.14 19:37:32 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/ws.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:32 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/ws.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:32 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/ws.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:35 WARN  no build target for: /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/Main.scala
+2025.12.14 19:37:35 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:35 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:35 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:36 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:36 WARN  no build target for: /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala
+2025.12.14 19:37:36 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:36 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:36 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:37 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:37 WARN  no build target for: /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala
+2025.12.14 19:37:37 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:37 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:39 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:39 WARN  no build target for: /home/lisandre-begon/Projet/event-replay-server/build.sbt
+2025.12.14 19:37:39 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:39 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:39 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:37:39 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+déc. 14, 2025 7:38:27 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFOS: Unsupported notification method: $/setTrace
+2025.12.14 19:38:37 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:38:37 WARN  no build target for: /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/Main.scala
+2025.12.14 19:38:37 WARN  no build target for: /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala
+2025.12.14 19:38:37 WARN  no build target for: /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala
+2025.12.14 19:38:37 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/http.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:38:37 WARN  no build target for: /home/lisandre-begon/Projet/event-replay-server/src/test/scala/com/example/ers/EventStoreSpec.scala
+2025.12.14 19:38:37 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/domain.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:38:37 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/test/scala/com/example/ers/EventStoreSpec.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:38:44 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/store.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 19:38:44 INFO  no build target found for /home/lisandre-begon/Projet/event-replay-server/src/main/scala/com/example/ers/ws.scala. Using presentation compiler with project's scala-library version: 3.3.6

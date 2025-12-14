@@ -1,0 +1,70 @@
+[0m[[0m[31merror[0m] [0m[0m[31m[31m-- [E006] Not Found Error: /home/lisandre-begon/Projet/event-replay-server2/event-replay-server/src/main/scala/com/example/ers/Main.scala:14:23 [0m[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m14 |[0m    (HttpApi.routes ++ WsApi.routes)[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m   |[0m                       ^^^^^[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m                       Not found: WsApi[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m longer explanation available when compiling with `-explain`[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m-- [E007] Type Mismatch Error: /home/lisandre-begon/Projet/event-replay-server2/event-replay-server/src/main/scala/com/example/ers/http.scala:32:32 [0m[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m32 |[0m      Method.POST / [31m"events"[0m -> handler { ([36mreq[0m: [35mRequest[0m) =>[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m   |[0m                                ^[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0mFound:    zio.http.Handler[?1.Env, ?2.Err, ?3.In, ?4.Out][0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0mRequired: zio.http.Handler[com.example.ers.EventStore, zio.http.Response, Any,[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m  zio.http.Response][0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0mwhere:    ?[31m1[0m is an unknown value of type zio.http.ToHandler.Typed[[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m  zio.http.Request =>[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m    zio.ZIO[com.example.ers.EventStore, Throwable | zio.http.Response,[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m      zio.http.Response][0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m  ,[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0mcom.example.ers.EventStore, Throwable | zio.http.Response, zio.http.Request,[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m  zio.http.Response][0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m          ?[31m2[0m is an unknown value of type zio.http.ToHandler.Typed[[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m  zio.http.Request =>[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m    zio.ZIO[com.example.ers.EventStore, Throwable | zio.http.Response,[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m      zio.http.Response][0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m  ,[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0mcom.example.ers.EventStore, Throwable | zio.http.Response, zio.http.Request,[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m  zio.http.Response][0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m          ?[31m3[0m is an unknown value of type zio.http.ToHandler.Typed[[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m  zio.http.Request =>[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m    zio.ZIO[com.example.ers.EventStore, Throwable | zio.http.Response,[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m      zio.http.Response][0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m  ,[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0mcom.example.ers.EventStore, Throwable | zio.http.Response, zio.http.Request,[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m  zio.http.Response][0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m          ?[31m4[0m is an unknown value of type zio.http.ToHandler.Typed[[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m  zio.http.Request =>[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m    zio.ZIO[com.example.ers.EventStore, Throwable | zio.http.Response,[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m      zio.http.Response][0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m  ,[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0mcom.example.ers.EventStore, Throwable | zio.http.Response, zio.http.Request,[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m  zio.http.Response][0m
+[0m[[0m[31merror[0m] [0m[0m[31m33 |[0m        [33mfor[0m {[0m
+[0m[[0m[31merror[0m] [0m[0m[31m34 |[0m          body <- req.body.asString[0m
+[0m[[0m[31merror[0m] [0m[0m[31m35 |[0m          createEvent <- ZIO[0m
+[0m[[0m[31merror[0m] [0m[0m[31m36 |[0m            .fromEither(body.fromJson[[35mCreateEvent[0m])[0m
+[0m[[0m[31merror[0m] [0m[0m[31m37 |[0m            .mapError([36merr[0m => Response.badRequest(err))[0m
+[0m[[0m[31merror[0m] [0m[0m[31m38 |[0m          event <- EventStore.create(createEvent)[0m
+[0m[[0m[31merror[0m] [0m[0m[31m39 |[0m        } [33myield[0m Response.json(event.toJson).copy(status = Status.Created)[0m
+[0m[[0m[31merror[0m] [0m[0m[31m40 |[0m      },[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m longer explanation available when compiling with `-explain`[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m-- [E006] Not Found Error: /home/lisandre-begon/Projet/event-replay-server2/event-replay-server/src/main/scala/com/example/ers/ws.scala:7:9 [0m[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m7 |[0m  [33mimport[0m JsonCodecs.[33mgiven[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m  |[0m         ^^^^^^^^^^[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m  |[0m         Not found: JsonCodecs - did you mean JsonCodec?[0m
+[0m[[0m[31merror[0m] [0m[0m[31m  |[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m  |[0m longer explanation available when compiling with `-explain`[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m-- [E006] Not Found Error: /home/lisandre-begon/Projet/event-replay-server2/event-replay-server/src/main/scala/com/example/ers/ws.scala:9:21 [0m[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m9 |[0m  [33mval[0m [36mroutes[0m: [35mRoutes[0m[[35mEventStore[0m, [35mResponse[0m] =[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m  |[0m                     ^^^^^^^^^^[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m  |[0m                     Not found: type EventStore[0m
+[0m[[0m[31merror[0m] [0m[0m[31m  |[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m  |[0m longer explanation available when compiling with `-explain`[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m-- [E006] Not Found Error: /home/lisandre-begon/Projet/event-replay-server2/event-replay-server/src/main/scala/com/example/ers/ws.scala:13:10 [0m[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m13 |[0m          EventStore.subscribe.foreach { [36mevent[0m =>[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m   |[0m          ^^^^^^^^^^[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m          Not found: EventStore[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m longer explanation available when compiling with `-explain`[0m
+[0m[[0m[31merror[0m] [0m[0m5 errors found[0m
