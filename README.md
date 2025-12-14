@@ -23,7 +23,7 @@ Ce projet est un serveur minimal de relecture d'événements écrit en Scala 3 u
 1. Clonez ce dépôt et accédez au répertoire du projet :
 
    ```bash
-   git clone <ce-depot>
+   git clone https://github.com/lisandre-begon/event-replay-server.git
    cd event-replay-server
    ```
 
